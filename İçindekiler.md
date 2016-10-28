@@ -1,1 +1,0 @@
-1. Algoritma Nedir? [Link](https://github.com/yavuzgedik/BilgisayarBilimleri/blob/master/Algoritmalar/Algoritma%20Nedir.md)
